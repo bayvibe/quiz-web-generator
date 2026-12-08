@@ -1,0 +1,4 @@
+interface:
+  display_name: "主题测试网页生成器"
+  short_description: "默认16题，先询问只要HTML还是协助上线，自查后交付或确认发布"
+  default_prompt: "使用 $quiz-web-generator，根据我提供的主题制作默认 16 题的测试网页，先问我只需要 HTML 文件还是也需要协助上线；需要上线时等我确认测试版后再发布。"

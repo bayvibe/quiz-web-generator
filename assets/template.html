@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f3ec">
+  <meta name="quiz-build" content="__QUIZ_BUILD__">
+  <meta name="description" content="__DESCRIPTION__">
+  <title>__TITLE__</title>
+  <style>
+    :root{--paper:#f5f3ec;--card:#fffefa;--ink:#233d34;--muted:#747d72;--accent:#32654f;--line:#e0e3d8;--soft:#edf1e7;--gold:#bc8546}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}button,select{font:inherit;color:inherit}button{cursor:pointer}button:disabled{opacity:.4;cursor:not-allowed}button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}[hidden]{display:none!important}
+    .wrap{max-width:650px;margin:auto;padding:24px 22px 48px}.brand{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--muted);margin:4px 0 30px;letter-spacing:2px}.brand strong{color:var(--ink);font-size:16px;letter-spacing:3px}.brand-mark{color:var(--accent);margin-right:8px}.eyebrow{font-size:12px;color:var(--gold);font-weight:700;letter-spacing:2px}.hero{padding:22px 0 18px}.hero h1{font-size:clamp(30px,6vw,44px);line-height:1.35;letter-spacing:-1px;overflow-wrap:anywhere;margin:14px 0 20px;max-width:560px}.subtitle{font-size:16px;color:var(--muted);max-width:470px}.hero-art{position:relative;height:130px;margin:24px 0;display:flex;align-items:center;justify-content:center;gap:24px;background:radial-gradient(ellipse,var(--soft) 0%,transparent 72%);border-block:1px solid var(--line)}.hero-art span{font-size:38px;transform:rotate(-10deg)}.hero-art span:nth-child(2){font-size:58px;transform:rotate(6deg)}.hero-art span:nth-child(3){transform:rotate(10deg)}.intro-box{padding:20px 0;color:var(--muted);font-size:14px}.facts{display:flex;gap:22px;margin:22px 0 20px;font-size:13px;color:var(--muted)}.facts b{color:var(--ink);font-size:18px;margin-right:5px}.button{border:0;border-radius:14px;padding:15px 18px;min-height:54px;font-weight:650;transition:background .15s}.primary{background:var(--accent);color:white;width:100%}.secondary{background:var(--soft);border:1px solid var(--line)}.button:hover:not(:disabled){filter:brightness(.96)}.small{font-size:12px;color:var(--muted)}.footnote{font-size:12px;color:var(--muted);text-align:center;margin:22px 0;line-height:1.8}.quiz-top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}.progress{height:5px;background:var(--line);border-radius:8px;margin:12px 0 34px}.progress i{height:100%;display:block;background:var(--accent);border-radius:inherit;transition:width .2s}.question-title{font-size:24px;line-height:1.6;letter-spacing:-.4px;margin:0 0 24px;overflow-wrap:anywhere}.options{display:grid;gap:12px}.option{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:17px 18px;line-height:1.7;font-size:15px}.option .letter{font-size:12px;width:23px;flex:0 0 23px;line-height:23px;text-align:center;border:1px solid var(--line);border-radius:50%;color:var(--muted);margin-top:1px}.option[aria-pressed="true"]{background:var(--soft);border:2px solid var(--accent);padding:16px 17px}.option[aria-pressed="true"] .letter{background:var(--accent);color:white;border-color:var(--accent)}.quiz-nav{display:grid;grid-template-columns:110px 1fr;gap:12px;margin:30px 0 16px}.result-head{text-align:center;padding:18px 0 26px}.result-emoji{font-size:76px;line-height:1.4;display:block;margin:14px 0}.result-name{font-size:38px;line-height:1.4;margin:4px 0 8px;overflow-wrap:anywhere}.tagline{color:var(--muted);font-size:16px;margin:10px 0 18px}.tags{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.tag{font-size:12px;padding:4px 12px;background:var(--soft);border-radius:20px;color:var(--accent)}.report-block{border-top:1px solid var(--line);padding:24px 0}.report-block h3{font-size:17px;margin:0 0 12px}.report-block p{margin:8px 0;color:#59675d;white-space:pre-line;overflow-wrap:anywhere}.strength-list{padding-left:20px;color:#59675d}.strength-list li{padding-bottom:8px}.dimension{margin:16px 0}.dim-meta,.dim-ends{display:flex;justify-content:space-between;gap:12px;font-size:13px}.dim-ends{font-size:11px;color:var(--muted);margin-top:6px}.dim-track{height:6px;background:var(--line);border-radius:8px;margin-top:8px}.dim-track i{display:block;height:100%;background:var(--accent);border-radius:inherit}.result-actions{display:grid;gap:12px;margin:20px 0}.preview-banner{background:#efe2bc;color:#66512b;padding:10px 16px;text-align:center;font-size:12px}.review-tools{margin:24px 0;border:1px dashed #c4c9b9;border-radius:12px;padding:14px;font-size:13px;background:var(--card)}.review-tools summary{cursor:pointer;color:var(--accent);font-weight:650}.review-row{display:flex;gap:10px;margin-top:14px;align-items:center}.review-row select{min-width:0;flex:1;padding:12px;border-radius:9px;background:white;border:1px solid var(--line)}.review-row button{padding:10px 14px;min-height:48px}.review-hint{font-size:12px;color:var(--muted);margin-bottom:0}.preview-note{background:#f0ead9;color:#74613f;padding:10px 14px;border-radius:10px;font-size:12px;margin-bottom:18px}dialog{width:min(94vw,650px);max-height:90vh;border:0;border-radius:18px;background:var(--card);padding:20px;color:var(--ink)}dialog::backdrop{background:#13271ecc}dialog h2{font-size:18px;margin:0}.dialog-top{display:flex;justify-content:space-between;gap:20px;align-items:center}.close{border:0;background:var(--soft);width:40px;height:40px;border-radius:50%;font-size:24px}.save-image{width:100%;display:block;border:1px solid var(--line);border-radius:10px;margin:16px 0}.download{display:block;text-align:center;text-decoration:none}.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:#233d34;color:white;padding:11px 20px;border-radius:10px;font-size:13px;max-width:90vw;z-index:5}.error-box{padding:24px;border:1px solid var(--line);border-radius:12px}noscript{display:block;padding:30px;text-align:center}
+    @media(max-width:380px){.wrap{padding:18px 16px 32px}.question-title{font-size:22px}.option{font-size:14px;padding:15px 14px}.option[aria-pressed="true"]{padding:14px 13px}.facts{gap:14px}.hero-art{gap:18px}.quiz-nav{grid-template-columns:96px 1fr}}
+  </style>
+</head>
+<body>
+  <noscript>请在启用 JavaScript 的浏览器中打开此测试。</noscript>
+  <div id="previewBanner" class="preview-banner" hidden>测试版 · 供你检查题目和结果，尚未正式发布</div>
+  <main class="wrap">
+    <header class="brand"><strong><span class="brand-mark">◈</span><span id="brand"></span></strong><span>趣味自我探索</span></header>
+    <section id="home" aria-labelledby="title">
+      <div class="hero"><div class="eyebrow">A LITTLE DISCOVERY</div><h1 id="title"></h1><p id="subtitle" class="subtitle"></p><div class="hero-art" aria-hidden="true" id="heroArt"></div><div class="facts"><span><b id="questionCount"></b>道情境题</span><span><b id="resultCount"></b>种结果</span><span>约 <b id="minutes"></b>分钟</span></div><p id="intro" class="intro-box"></p><button id="start" class="button primary">开始测试 <span aria-hidden="true">↗</span></button></div>
+    </section>
+    <section id="quiz" hidden aria-labelledby="questionText">
+      <div class="quiz-top"><span>选择最接近你的反应</span><span id="counter" aria-live="polite"></span></div><div class="progress" role="progressbar" aria-label="答题进度" aria-valuemin="0" aria-valuemax="100" id="progress"><i id="progressFill"></i></div><h2 class="question-title" id="questionText" tabindex="-1"></h2><div class="options" id="options" role="group" aria-labelledby="questionText"></div><div class="quiz-nav"><button id="previous" class="button secondary">上一题</button><button id="next" class="button primary" disabled>下一题</button></div><p class="small">没有标准答案，也不用选“应该成为”的样子。</p>
+    </section>
+    <section id="result" hidden aria-labelledby="resultName">
+      <div id="exampleNote" class="preview-note" hidden>这是结果文案预览。维度数值为该类型示例，不是实际答题结果。</div>
+      <div class="result-head"><div class="eyebrow">你的主题匹配结果</div><span class="result-emoji" id="resultEmoji" aria-hidden="true"></span><h2 class="result-name" id="resultName" tabindex="-1"></h2><p class="tagline" id="tagline"></p><div class="tags" id="tags"></div><p class="small" id="tieNote" hidden>你的两种类型倾向接近，也可以参考相邻类型的特点。</p></div>
+      <div class="report-block"><h3>01 / 你的样子</h3><p id="description"></p></div>
+      <div class="report-block"><h3>02 / 你的维度倾向</h3><div id="dimensions"></div></div>
+      <div class="report-block"><h3>03 / 你擅长的事</h3><ul class="strength-list" id="strengths"></ul></div>
+      <div class="report-block"><h3>04 / 容易忽略的事</h3><p id="blindspot"></p></div>
+      <div class="report-block"><h3>05 / 给你的小建议</h3><p id="advice"></p></div>
+      <div class="result-actions"><button id="save" class="button primary">保存结果图</button><button id="restart" class="button secondary">重新测试</button></div>
+    </section>
+    <details id="reviewTools" class="review-tools" hidden><summary>查看各类结果 · 测试版专用</summary><div class="review-row"><select id="resultPicker" aria-label="选择要预览的结果"></select><button id="previewResult" class="button secondary">查看结果</button></div><p class="review-hint">可以逐一检查全部结果，也可以回到首页完整答题。</p><button id="backHome" class="button secondary" style="margin-top:12px;width:100%">回到测试首页</button></details>
+    <footer class="footnote" id="disclaimer"></footer>
+  </main>
+  <dialog id="saveDialog" aria-labelledby="saveTitle"><div class="dialog-top"><h2 id="saveTitle">保存你的结果</h2><button id="closeSave" class="close" aria-label="关闭保存窗口">×</button></div><p class="small">手机可长按图片保存，也可以使用下方下载按钮。</p><img id="saveImage" class="save-image" alt="完整测试结果图"><a id="downloadImage" class="button primary download" download="测试结果.png">下载结果图</a></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script id="quizConfig" type="application/json">__QUIZ_CONFIG__</script>
+  <script>__QUIZ_ENGINE__</script>
+  <script>
+  (() => {
+    'use strict';
+    const config = JSON.parse(document.getElementById('quizConfig').textContent), preview = __PREVIEW_MODE__;
+    const $ = id => document.getElementById(id), state = {index:0,answers:[],order:[],result:null,example:false};
+    let imageUrl = '', toastTimer;
+    function text(id, value) { $(id).textContent = value; }
+    function notify(message) { text('toast',message); $('toast').hidden=false; clearTimeout(toastTimer); toastTimer=setTimeout(()=>$('toast').hidden=true,2800); }
+    function screen(id) { ['home','quiz','result'].forEach(x=>$(x).hidden=x!==id); window.scrollTo(0,0); }
+    function closeImage() { if($('saveDialog').open)$('saveDialog').close(); $('saveImage').removeAttribute('src'); $('downloadImage').removeAttribute('href'); if(imageUrl){ URL.revokeObjectURL(imageUrl); imageUrl=''; } }
+    function reset() {closeImage();state.index=0;state.answers=Array(config.questions.length).fill(null);state.order=config.questions.map(q=>QuizEngine.shuffle(q.options.map((_,i)=>i)));state.result=null;state.example=false;screen('home');}
+    function renderQuestion() {
+      const q=config.questions[state.index], chosen=state.answers[state.index];
+      text('questionText',q.text);text('counter',`${state.index+1} / ${config.questions.length}`);
+      const pct=Math.round(state.index/config.questions.length*100);$('progressFill').style.width=pct+'%';$('progress').setAttribute('aria-valuenow',String(pct));
+      $('options').replaceChildren();
+      state.order[state.index].forEach((original,displayIndex)=>{
+        const b=document.createElement('button'),letter=document.createElement('span'),label=document.createElement('span');b.type='button';b.className='option';b.dataset.optionIndex=String(original);b.setAttribute('aria-pressed',String(chosen===original));letter.className='letter';letter.textContent='ABCD'[displayIndex];label.textContent=q.options[original].text;b.append(letter,label);
+        b.onclick=()=>{state.answers[state.index]=original;Array.from($('options').children).forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('next').disabled=false;};$('options').append(b);
+      });
+      $('previous').disabled=state.index===0;$('next').disabled=chosen===null;text('next',state.index===config.questions.length-1?'查看我的结果':'下一题');$('questionText').focus({preventScroll:true});
+    }
+    function renderResult(resultId,values,example,tied) {
+      const r=config.results.find(x=>x.id===resultId);state.result={r,values};state.example=example;
+      text('resultEmoji',r.emoji);text('resultName',r.name);text('tagline',r.tagline);text('description',r.description);text('blindspot',r.blindspot);text('advice',r.advice);$('exampleNote').hidden=!example;$('tieNote').hidden=!tied;
+      $('tags').replaceChildren(...r.tags.map(t=>{const e=document.createElement('span');e.className='tag';e.textContent=t;return e;}));
+      $('strengths').replaceChildren(...r.strengths.map(t=>{const e=document.createElement('li');e.textContent=t;return e;}));
+      $('dimensions').replaceChildren(...config.dimensions.map(d=>{
+        const e=document.createElement('div');e.className='dimension';const meta=document.createElement('div');meta.className='dim-meta';const label=document.createElement('span'),value=document.createElement('span');label.textContent=d.label;value.textContent=Math.round(values[d.id]);meta.append(label,value);const track=document.createElement('div');track.className='dim-track';const fill=document.createElement('i');fill.style.width=Math.round(values[d.id])+'%';track.append(fill);const ends=document.createElement('div');ends.className='dim-ends';const low=document.createElement('span'),high=document.createElement('span');low.textContent=d.low;high.textContent=d.high;ends.append(low,high);e.append(meta,track,ends);return e;
+      }));screen('result');$('resultName').focus({preventScroll:true});
+    }
+    function makePoster() {
+      const {r,values}=state.result,canvas=document.createElement('canvas'),c=canvas.getContext('2d'),W=1000,pad=70,contentW=W-pad*2;
+      if(!c)throw new Error('图片生成不可用');
+      function wrap(value,maxWidth,size,weight=400){c.font=`${weight} ${size}px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif`;const lines=[];String(value).split('\n').forEach(p=>{let line='';for(const char of p){if(line&&c.measureText(line+char).width>maxWidth){lines.push(line);line=char;}else line+=char;}lines.push(line);});return lines;}
+      const blocks=[['你的样子',r.description],['你擅长的事',r.strengths.map(s=>'• '+s).join('\n')],['容易忽略的事',r.blindspot],['给你的小建议',r.advice]];
+      const headerLines=wrap(config.brand+' · '+config.title,contentW,24),taglineLines=wrap(r.tagline,contentW,30,500),titleLines=wrap(r.name,contentW,58,700),heights=blocks.map(b=>123+wrap(b[1],contentW,28).length*48),footerLines=wrap(config.disclaimer,contentW,20);
+      canvas.width=W;canvas.height=65+headerLines.length*38+42+135+titleLines.length*80+taglineLines.length*48+32+heights.reduce((a,b)=>a+b,0)+95+config.dimensions.length*90+10+footerLines.length*34+65+(state.example?60:0);
+      c.fillStyle='#f5f3ec';c.fillRect(0,0,W,canvas.height);let y=65;
+      function draw(value,x,y0,size,color='#233d34',weight=400,align='left'){c.font=`${weight} ${size}px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif`;c.fillStyle=color;c.textAlign=align;c.textBaseline='top';c.fillText(String(value),x,y0);}
+      function para(value,y0,size=28,lineH=48,color='#59675d'){const lines=wrap(value,contentW,size);lines.forEach((s,i)=>draw(s,pad,y0+i*lineH,size,color));return y0+lines.length*lineH;}
+      function line(){c.fillStyle='#dce0d4';c.fillRect(pad,y,contentW,2);y+=35;}
+      headerLines.forEach(s=>{draw(s,pad,y,24,'#747d72');y+=38;});y+=42;draw(r.emoji,W/2,y,92,'#233d34',400,'center');y+=135;
+      titleLines.forEach(s=>{draw(s,W/2,y,58,'#233d34',700,'center');y+=80;});taglineLines.forEach(s=>{draw(s,W/2,y,30,'#747d72',500,'center');y+=48;});y+=32;
+      if(state.example){draw('测试版 · 结果示例',W/2,y,24,'#9b773e',600,'center');y+=60;}
+      blocks.forEach((b,i)=>{line();draw(b[0],pad,y,30,'#233d34',700);y+=53;y=para(b[1],y);y+=35;if(i===0){line();draw('你的维度倾向',pad,y,30,'#233d34',700);y+=60;config.dimensions.forEach(d=>{draw(d.label,pad,y,26);draw(Math.round(values[d.id]),W-pad,y,26,'#32654f',600,'right');y+=42;c.fillStyle='#dce0d4';c.fillRect(pad,y,contentW,8);c.fillStyle='#32654f';c.fillRect(pad,y,contentW*values[d.id]/100,8);y+=48;});}});
+      y+=10;para(config.disclaimer,y,20,34,'#747d72');return canvas;
+    }
+    $('start').onclick=()=>{reset();screen('quiz');renderQuestion();};
+    $('previous').onclick=()=>{if(state.index>0){state.index--;renderQuestion();}};
+    $('next').onclick=()=>{if(state.answers[state.index]===null)return;if(state.index<config.questions.length-1){state.index++;renderQuestion();window.scrollTo(0,0);}else{try{const scored=QuizEngine.score(config,state.answers);renderResult(scored.resultId,scored.values,false,scored.tied);}catch(error){notify(error.message);}}};
+    $('restart').onclick=reset;$('backHome').onclick=reset;
+    $('previewResult').onclick=()=>{const r=config.results.find(x=>x.id===$('resultPicker').value);renderResult(r.id,r.profile,true,false);};
+    $('save').onclick=async()=>{if(!state.result)return;const b=$('save');b.disabled=true;text('save','正在生成图片…');try{const canvas=makePoster(),blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw new Error('图片生成失败');closeImage();imageUrl=URL.createObjectURL(blob);$('saveImage').src=imageUrl;$('downloadImage').href=imageUrl;$('downloadImage').download=config.slug+'-'+state.result.r.id+'.png';if(typeof $('saveDialog').showModal==='function')$('saveDialog').showModal();else $('saveDialog').setAttribute('open','');}catch(error){notify(error.message||'图片生成失败，请重试');}finally{b.disabled=false;text('save','保存结果图');}};
+    $('closeSave').onclick=closeImage;$('saveDialog').addEventListener('cancel',e=>{e.preventDefault();closeImage();});
+    text('brand',config.brand);text('title',config.title);text('subtitle',config.subtitle);text('intro',config.intro);text('questionCount',config.questions.length);text('resultCount',config.results.length);text('minutes',config.minutes);text('disclaimer',config.disclaimer);
+    $('heroArt').replaceChildren(...config.results.slice(0,3).map(r=>{const s=document.createElement('span');s.textContent=r.emoji;return s;}));
+    if(preview){$('previewBanner').hidden=false;$('reviewTools').hidden=false;config.results.forEach(r=>{const o=document.createElement('option');o.value=r.id;o.textContent=r.emoji+' '+r.name;$('resultPicker').append(o);});}
+    reset();
+  })();
+  </script>
+</body>
+</html>
